@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "sentinel-intel": {
+      "type": "stdio",
+      "command": "D:/cloudonhire/threat-intel-platform/mcp_server/.venv/Scripts/python.exe",
+      "args": ["D:/cloudonhire/threat-intel-platform/mcp_server/server.py"],
+      "tools": ["normalize_indicator", "content_fingerprint", "inspect_url_surface"]
+    }
+  }
+}
